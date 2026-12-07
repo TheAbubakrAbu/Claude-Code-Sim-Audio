@@ -6,7 +6,7 @@
 
 **Keeps the iOS simulators [Claude Code](https://docs.anthropic.com/en/docs/claude-code) runs off your speakers, while Claude can still record and measure what they play.** A small macOS guard routes every simulator's sound into a silent virtual device, catches anything that slips past, and gives Claude a `simaudio record` command so it can test an alarm or a sound effect without you ever hearing it.
 
-[![tests](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/actions/workflows/tests.yml)
+[![tests](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Claude-Code-Sim-Audio?color=0D96F6)](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/releases/latest) [![Claude Code hooks](https://img.shields.io/badge/Claude%20Code-hooks-D97757?logo=claude&logoColor=white)](https://docs.anthropic.com/en/docs/claude-code) ![Swift, Objective-C and C](https://img.shields.io/badge/Swift%20%C2%B7%20Objective--C%20%C2%B7%20C-F05138?logo=swift&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=white) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Claude-Code-Sim-Audio?color=97CA00)](LICENSE)
 
 Created by **Abubakr Elmallah** on **November 17, 2026**.
 
