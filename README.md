@@ -1,5 +1,9 @@
 # Claude Code Sim Audio
 
+<a href="https://abubakrelmallah.com/projects/#app-claude-sim-audio">
+  <img src="Logo.png" alt="Claude Code Sim Audio logo" width="120"/>
+</a>
+
 **Keeps the iOS simulators [Claude Code](https://docs.anthropic.com/en/docs/claude-code) runs off your speakers, while Claude can still record and measure what they play.** A small macOS guard routes every simulator's sound into a silent virtual device, catches anything that slips past, and gives Claude a `simaudio record` command so it can test an alarm or a sound effect without you ever hearing it.
 
 [![tests](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Sim-Audio/actions/workflows/tests.yml)
